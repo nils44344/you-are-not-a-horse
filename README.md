@@ -30,9 +30,9 @@ A/B in Claude Code: the same model and tasks, a fresh copy of a small test proje
 
 **Claude Code (one command):**
 ```
-/plugin install you-are-not-a-horse --marketplace OWNER/you-are-not-a-horse
+/plugin install you-are-not-a-horse --marketplace nils44344/you-are-not-a-horse
 ```
-Older Claude Code: `/plugin marketplace add OWNER/you-are-not-a-horse`, then `/plugin install you-are-not-a-horse@you-are-not-a-horse`.
+Older Claude Code: `/plugin marketplace add nils44344/you-are-not-a-horse`, then `/plugin install you-are-not-a-horse@you-are-not-a-horse`.
 Or copy `skills/you-are-not-a-horse/` into `~/.claude/skills/`.
 
 Then paste the block from [ALWAYS-ON.md](ALWAYS-ON.md) into your `CLAUDE.md`. Skills load only when a request matches; these few lines are always on, and the measured gains came with them.
