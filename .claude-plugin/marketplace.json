@@ -1,0 +1,13 @@
+{
+  "name": "you-are-not-a-horse",
+  "owner": {
+    "name": "you-are-not-a-horse contributors"
+  },
+  "plugins": [
+    {
+      "name": "you-are-not-a-horse",
+      "source": "./",
+      "description": "Takes the blinkers off your agent: 'fix it and all' fixes every case, 'done' only after a check, fewer tokens, and ranked growth options after each task. Measured A/B."
+    }
+  ]
+}
